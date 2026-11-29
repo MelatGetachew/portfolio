@@ -14,15 +14,15 @@ import Chronosproduct01 from './assets/work/Chronosproduct01.png'
 import Chronosproduct02 from './assets/work/Chronosproduct02.png'
 import Chronosproduct03 from './assets/work/Chronosproduct03.png'
 
-import SmartPrepproduct01 from './assets/work/smartprepproduct01.png'
-import SmartPrepproduct02 from './assets/work/smartprepproduct02.png'
-import SmartPrepproduct03 from './assets/work/smartprepproduct03.png'
-import SmartPrepproduct04 from './assets/work/smartprepproduct04.png'
+import SmartPrepproduct01 from './assets/work/SmartPrepproduct01.png'
+import SmartPrepproduct02 from './assets/work/SmartPrepproduct02.png'
+import SmartPrepproduct03 from './assets/work/SmartPrepproduct03.png'
+import SmartPrepproduct04 from './assets/work/SmartPrepproduct04.png'
 
-import Weyriayeproduct01 from './assets/work/weyriayeproduct01.png'
-import Weyriayeproduct02 from './assets/work/weyriayeproduct02.png'
-import Weyriayeproduct03 from './assets/work/weyriayeproduct03.png'
-import Weyriayeproduct04 from './assets/work/weyriayeproduct04.png'
+import Weyriayeproduct01 from './assets/work/Weyriayeproduct01.png'
+import Weyriayeproduct02 from './assets/work/Weyriayeproduct02.png'
+import Weyriayeproduct03 from './assets/work/Weyriayeproduct03.png'
+import Weyriayeproduct04 from './assets/work/Weyriayeproduct04.png'
 
 
 import EVAPhoneProduct00 from './assets/work/EVA-phoneproduct00.png'
@@ -39,7 +39,7 @@ import Prestigeproduct01 from './assets/work/Prestigeproduct01.png'
 import Prestigeproduct02 from './assets/work/Prestigeproduct02.png'
 import Prestigeproduct03 from './assets/work/Prestigeproduct03.png'
 import Prestigeproduct04 from './assets/work/Prestigeproduct04.png'
-import Prestigeproduct05 from './assets/work/prestigeproduct05.png'
+import Prestigeproduct05 from './assets/work/Prestigeproduct05.png'
 import Prestigeproduct06 from './assets/work/Prestigeproduct06.png'
 
 
